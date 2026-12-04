@@ -1,0 +1,7 @@
+False
+
+The function COUNT(*) is used to calculate the numbers of rows.
+
+OR
+
+The function SUM(column_name) is used to calculate the sum of numeric columns.

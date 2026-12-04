@@ -1,0 +1,3 @@
+False
+
+When deleting a row in a parent table, the related table are deleted also if ON DELETE CASCADE is set. 
